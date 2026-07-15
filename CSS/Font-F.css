@@ -1,0 +1,40 @@
+@font-face{
+    font-family: job;
+    font-weight: 500;
+    src: url(../Media/OpenSans-Light.ttf);
+}
+@font-face{
+    font-family: panda;
+    font-weight: 500;
+    src: url(../Media/Poppins-Light.ttf);
+}
+@font-face{
+    font-family: hear;
+    font-weight: 600;
+    src: url(../Media/Poppins-Regular.ttf);
+}
+@font-face{
+    font-family: boos;
+    font-weight: 500;
+    src: url(../Media/Poppins-Regular.ttf);
+}
+@font-face{
+    font-family: cat;
+    font-weight: 400;
+    src: url(../Media/Poppins-SemiBold.ttf);
+}
+@font-face{
+    font-family: phone;
+    font-weight: 400;
+    src: url(../Media/Raleway-Bold.ttf);
+}
+@font-face{
+    font-family: sea;
+    font-weight: 300;
+    src: url(../Media/Raleway-Light.ttf);
+}
+@font-face{
+    font-family: read;
+    font-weight: 400;
+    src: url(../Media/Raleway-Thin.ttf);
+}
